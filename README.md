@@ -74,7 +74,7 @@ My GitHub activity and every pull request I've had merged into a repository **I 
 | <img src="https://avatars.githubusercontent.com/u/348843665?v=4&s=40" width="16" height="16" align="center"> [AidTraceHQ/AidTraceLabs](https://github.com/AidTraceHQ/AidTraceLabs) | 1 | **4** | Nov 2026 |
 | <img src="https://avatars.githubusercontent.com/u/205609005?v=4&s=40" width="16" height="16" align="center"> [Altacon-Labs/RevMarket](https://github.com/Altacon-Labs/RevMarket) | 2 | **3** | Nov 2026 |
 | <img src="https://avatars.githubusercontent.com/u/145670162?u=eb54c86731b38ab9d3ba2f72201a4e0fe9b8c6b9&v=4&s=40" width="16" height="16" align="center"> [Indrajeety993648/javascript_Chess](https://github.com/Indrajeety993648/javascript_Chess) | 1 | **3** | Sep 2024 |
-| <img src="https://avatars.githubusercontent.com/u/105521093?u=eb3e1ea4492c669a412fb48a149d0b97d77e6185&v=4&s=40" width="16" height="16" align="center"> [dotandev/hintents](https://github.com/dotandev/hintents) | 15 | **2** | Dec 2026 |
+| <img src="https://avatars.githubusercontent.com/u/105521093?u=eb3e1ea4492c669a412fb48a149d0b97d77e6185&v=4&s=40" width="16" height="16" align="center"> [dotandev/hintents](https://github.com/dotandev/hintents) | 16 | **2** | Dec 2026 |
 | <img src="https://avatars.githubusercontent.com/u/179235403?v=4&s=40" width="16" height="16" align="center"> [Coronasafe/leaderboard-data.old](https://github.com/Coronasafe/leaderboard-data.old) | 5 | **2** | Aug 2024 |
 | <img src="https://avatars.githubusercontent.com/u/190044620?v=4&s=40" width="16" height="16" align="center"> [akkuea/akkuea](https://github.com/akkuea/akkuea) | 144 | **1** | Nov 2026 |
 | <img src="https://avatars.githubusercontent.com/u/162732805?v=4&s=40" width="16" height="16" align="center"> [storacha/guppy](https://github.com/storacha/guppy) | 16 | **1** | Dec 2025 |
@@ -130,7 +130,7 @@ My GitHub activity and every pull request I've had merged into a repository **I 
 
 </details>
 
-<sub>Auto-generated from the GitHub API by a scheduled workflow · counts only PRs to repositories I don't own · last updated 2026-12-05</sub>
+<sub>Auto-generated from the GitHub API by a scheduled workflow · counts only PRs to repositories I don't own · last updated 2026-12-06</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## 🚀 Featured projects
