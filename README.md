@@ -66,7 +66,7 @@ My GitHub activity and every pull request I've had merged into a repository **I 
 </picture>
 
 <!-- CONTRIBUTIONS:START -->
-**665 contributions on GitHub** (437 commits · 47 pull requests · 16 issues) since 2023, including **28 pull requests merged into 15 projects I don't own**.
+**665 contributions on GitHub** (439 commits · 47 pull requests · 16 issues) since 2023, including **28 pull requests merged into 15 projects I don't own**.
 
 | Repository | ⭐ Stars | Merged PRs | Latest merge |
 |:--|--:|--:|:--|
@@ -130,7 +130,7 @@ My GitHub activity and every pull request I've had merged into a repository **I 
 
 </details>
 
-<sub>Auto-generated from the GitHub API by a scheduled workflow · counts only PRs to repositories I don't own · last updated 2026-12-10</sub>
+<sub>Auto-generated from the GitHub API by a scheduled workflow · counts only PRs to repositories I don't own · last updated 2026-12-11</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## 🚀 Featured projects
