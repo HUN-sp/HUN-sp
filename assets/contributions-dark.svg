@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="392" viewBox="0 0 840 392" role="img" aria-label="669 contributions; 28 merged pull requests to 15 repositories I don't own">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="392" viewBox="0 0 840 392" role="img" aria-label="664 contributions; 28 merged pull requests to 15 repositories I don't own">
   <defs>
     <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
   </defs>
@@ -24,7 +24,7 @@
   <text x="692" y="40" class="sub">live · 2026-12-27</text>
   
     <g transform="translate(32,96)">
-      <text class="num" y="0">669</text>
+      <text class="num" y="0">664</text>
       <text class="lbl" y="24">contributions</text>
     </g>
     <g transform="translate(192,96)">
@@ -32,7 +32,7 @@
       <text class="lbl" y="24">commits</text>
     </g>
     <g transform="translate(352,96)">
-      <text class="num" y="0">47</text>
+      <text class="num" y="0">46</text>
       <text class="lbl" y="24">pull requests</text>
     </g>
     <g transform="translate(512,96)">
