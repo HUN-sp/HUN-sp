@@ -78,7 +78,7 @@ My GitHub activity and every pull request I've had merged into a repository **I 
 | <img src="https://avatars.githubusercontent.com/u/179235403?v=4&s=40" width="16" height="16" align="center"> [Coronasafe/leaderboard-data.old](https://github.com/Coronasafe/leaderboard-data.old) | 5 | **2** | Aug 2024 |
 | <img src="https://avatars.githubusercontent.com/u/190044620?v=4&s=40" width="16" height="16" align="center"> [akkuea/akkuea](https://github.com/akkuea/akkuea) | 174 | **1** | Nov 2026 |
 | <img src="https://avatars.githubusercontent.com/u/162732805?v=4&s=40" width="16" height="16" align="center"> [storacha/guppy](https://github.com/storacha/guppy) | 16 | **1** | Dec 2025 |
-| <img src="https://avatars.githubusercontent.com/u/357489729?v=4&s=40" width="16" height="16" align="center"> [gloam-labs/wraith](https://github.com/gloam-labs/wraith) | 7 | **1** | Nov 2026 |
+| <img src="https://avatars.githubusercontent.com/u/357489729?v=4&s=40" width="16" height="16" align="center"> [gloam-labs/wraith](https://github.com/gloam-labs/wraith) | 8 | **1** | Nov 2026 |
 | <img src="https://avatars.githubusercontent.com/u/275600000?v=4&s=40" width="16" height="16" align="center"> [wraith-protocol/www](https://github.com/wraith-protocol/www) | 5 | **1** | Nov 2026 |
 | <img src="https://avatars.githubusercontent.com/u/36362019?u=2ef3e2b0ff93a1004ae64bbb5a452a2684a2f48b&v=4&s=40" width="16" height="16" align="center"> [yasharya2901/Python-Price-Scrapper](https://github.com/yasharya2901/Python-Price-Scrapper) | 5 | **1** | Dec 2023 |
 | <img src="https://avatars.githubusercontent.com/u/287772980?v=4&s=40" width="16" height="16" align="center"> [mind-vault-1/mindvault](https://github.com/mind-vault-1/mindvault) | 3 | **1** | Nov 2026 |
